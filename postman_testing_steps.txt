@@ -1,0 +1,36 @@
+POSTMAN TESTING STEPS
+
+1. Run the Flask app:
+   python app.py
+
+2. Open Postman
+
+3. Test without API key:
+   Method: GET
+   URL: http://127.0.0.1:5000/api/convert?from=USD&to=INR&amount=10
+   Expected: 401 Unauthorized
+
+4. Test with API key:
+   Method: GET
+   URL: http://127.0.0.1:5000/api/convert?from=USD&to=INR&amount=10
+
+   Headers:
+   x-api-key: my-secret-key-123
+
+   Expected: JSON response with converted amount
+
+5. Test XML output:
+   Method: GET
+   URL: http://127.0.0.1:5000/api/convert?from=USD&to=INR&amount=10&format=xml
+
+   Headers:
+   x-api-key: my-secret-key-123
+
+   Expected: XML response
+
+6. Test supported currencies:
+   Method: GET
+   URL: http://127.0.0.1:5000/api/currencies
+
+   Headers:
+   x-api-key: my-secret-key-123

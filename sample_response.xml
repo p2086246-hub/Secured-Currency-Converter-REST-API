@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<currencyConversion>
+    <from>USD</from>
+    <to>INR</to>
+    <amount>10.0</amount>
+    <rate>83.12</rate>
+    <convertedAmount>831.2</convertedAmount>
+    <date>2026-04-27</date>
+    <externalService>Frankfurter API</externalService>
+</currencyConversion>

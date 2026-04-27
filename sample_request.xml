@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<currencyRequest>
+    <from>USD</from>
+    <to>INR</to>
+    <amount>10</amount>
+</currencyRequest>
